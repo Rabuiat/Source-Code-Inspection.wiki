@@ -98,31 +98,31 @@ Ações do Ator	Ações do Sistema
 
 1.4.1	Tela principal
 
-[https://github.com/Rabuiat/Source-Code-Inspection/blob/master/14telaPrincipal.png]
+[[https://github.com/Rabuiat/Source-Code-Inspection/blob/master/14telaPrincipal.png]]
 
 
 2	Projeto Orientado a Objetos
 
 2.1	Diagrama de Classes Principal
 
-[https://github.com/Rabuiat/Source-Code-Inspection/blob/master/21DiagramaDeClassesPrincipal.png]
+[[https://github.com/Rabuiat/Source-Code-Inspection/blob/master/21DiagramaDeClassesPrincipal.png]]
 
 
 2.2	Diagrama de Classes de interação
 
-[https://github.com/Rabuiat/Source-Code-Inspection/blob/master/22DiagramaDeClasses-Interacao.png]
+[[https://github.com/Rabuiat/Source-Code-Inspection/blob/master/22DiagramaDeClasses-Interacao.png]]
 
 2.3	Diagrama de Seqüência – Inserir dinheiro
-[https://github.com/Rabuiat/Source-Code-Inspection/blob/master/23DiagramaDeSequencia.png]
+[[https://github.com/Rabuiat/Source-Code-Inspection/blob/master/23DiagramaDeSequencia.png]]
  
 
 2.4	Diagrama de Seqüência – Solicitar bilhete
 
-[https://github.com/Rabuiat/Source-Code-Inspection/blob/master/24DiagramaDeSequencia-SolicitarBilhete.png]
+[[https://github.com/Rabuiat/Source-Code-Inspection/blob/master/24DiagramaDeSequencia-SolicitarBilhete.png]]
 
 2.5	Diagrama de Seqüência – Solicitar troco
 
-[https://github.com/Rabuiat/Source-Code-Inspection/blob/master/25DiagramaDeSequencia-SolicitarTroco.png]
+[[https://github.com/Rabuiat/Source-Code-Inspection/blob/master/25DiagramaDeSequencia-SolicitarTroco.png]]
 
 É importante salientar que estes diagramas representam apenas o fluxo principal dos casos de uso.
 
