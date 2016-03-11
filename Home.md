@@ -14,7 +14,7 @@ Cliente	Usuário da máquina de vender bilhetes.
 
 1.2	Diagrama dos Casos de Uso
 
- 
+[[https://github.com/Rabuiat/Source-Code-Inspection/blob/master/12caso_de_uso.png]]
 
 
 1.3	Especificação dos Casos de Uso
