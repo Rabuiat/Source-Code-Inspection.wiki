@@ -2,7 +2,7 @@
 
 ##  1. Engenharia de Requisitos
 
-As estações de trem freqüentemente fornecem máquinas de vender bilhetes que imprimem um bilhete quando um cliente insere uma quantia de dinheiro para pagar a passagem. As máquinas mantêm uma soma total da quantidade de dinheiro que coletou durante toda sua operação. A máquina precisa devolver o dinheiro (troco) caso o cliente solicite.
+As estações de trem freqüentemente fornecem máquinas de vender bilhetes que imprimem um bilhete quando um cliente insere uma quantia de dinheiro para pagar a passagem. As máquinas exibem uma soma total da quantidade de dinheiro que coletou durante toda sua operação. A máquina precisa devolver o dinheiro (troco) caso o cliente solicite. Só será possível realizar pagamentos em dinheiro.
 
 ### 1.1	Catálogo dos Atores
 
