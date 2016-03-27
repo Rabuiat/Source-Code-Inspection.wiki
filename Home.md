@@ -45,7 +45,7 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 [[https://raw.githubusercontent.com/Rabuiat/Source-Code-Inspection/master/Source%20Code%20Inspection/img/22DiagramaDeClassesDeIntera%C3%A7ao.png ]]
 
 ### 2.3	Diagrama de Seqüência – Inserir dinheiro
-[[https://raw.githubusercontent.com/Rabuiat/Source-Code-Inspection/master/23InserirPapelMoedaV2.png]]
+[[https://raw.githubusercontent.com/Rabuiat/Source-Code-Inspection/ed82c3942c005a96dff632600d86801c6a29df45/23InserirPapelMoedaV2.png]]
  
 
 ### 2.4	Diagrama de Seqüência – Solicitar bilhete
