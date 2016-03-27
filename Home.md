@@ -17,7 +17,7 @@ Descrição: Usuário da máquina de vender bilhetes.
 
 ### 1.3	Especificação dos Casos de Uso
 
- 1.3.1	CSU01 – Inserir dinheiro
+#### 1.3.1	CSU01 – Inserir dinheiro
 
 Identificador	CSU01
 Nome	Inserir dinheiro
@@ -47,7 +47,7 @@ Ações do Ator	Ações do Sistema
 	4. Volta ao passo 6 do Fluxo Principal.
 
 
-1.3.2	CSU02 – Solicitar bilhete
+#### 1.3.2	CSU02 – Solicitar bilhete
 
 Identificador	CSU02
 Nome	Solicitar bilhete
@@ -72,7 +72,7 @@ Ações do Ator	Ações do Sistema
 	2. Volta ao passo 3 do Fluxo Principal.
 
 
-1.3.2	CSU03 – Solicitar troco
+#### 1.3.2	CSU03 – Solicitar troco
 
 Identificador	CSU03
 Nome	Solicitar troco
@@ -94,7 +94,7 @@ Ações do Ator	Ações do Sistema
 
 ### 1.4	Protótipos
 
-1.4.1	Tela principal
+#### 1.4.1	Tela principal
 
 [[https://github.com/Rabuiat/Source-Code-Inspection/blob/master/14telaPrincipal.png]]
 
