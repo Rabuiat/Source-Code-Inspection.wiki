@@ -96,7 +96,7 @@ Ações do Ator	Ações do Sistema
 
 ### 2.2	Diagrama de Classes de interação
 
-[[https://github.com/Rabuiat/Source-Code-Inspection/blob/master/22DiagramaDeClasses-Interacao.png]]
+[[ https://raw.githubusercontent.com/Rabuiat/Source-Code-Inspection/4a30b9f2b5e643d093fed80b1712296ec8af155d/Source%20Code%20Inspection/img/22DiagramaDeClassesDeIntera%C3%A7ao.png ]]
 
 ### 2.3	Diagrama de Seqüência – Inserir dinheiro
 [[https://github.com/Rabuiat/Source-Code-Inspection/blob/master/23DiagramaDeSequencia.png]]
