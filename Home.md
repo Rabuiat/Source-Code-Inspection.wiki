@@ -91,7 +91,7 @@ Ações do Ator	Ações do Sistema
 
 ### 2.1	Diagrama de Classes Principal
 
-[[https://github.com/Rabuiat/Source-Code-Inspection/blob/master/21DiagramadeClassesPrincipal.jpg]]
+[[https://raw.githubusercontent.com/Rabuiat/Source-Code-Inspection/master/Source%20Code%20Inspection/img/21DiagramaDeClassesPrincipal.png]]
 
 
 ### 2.2	Diagrama de Classes de interação
