@@ -42,7 +42,7 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 
 ### 2.2	Diagrama de Classes de interação
 
-[[ https://raw.githubusercontent.com/Rabuiat/Source-Code-Inspection/master/22DiagramaDeClasses-Interacao.png ]]
+[[https://raw.githubusercontent.com/Rabuiat/Source-Code-Inspection/master/Source%20Code%20Inspection/img/22DiagramaDeClassesDeIntera%C3%A7ao.png ]]
 
 ### 2.3	Diagrama de Seqüência – Inserir dinheiro
 [[https://raw.githubusercontent.com/Rabuiat/Source-Code-Inspection/master/23InserirPapelMoedaV2.png]]
