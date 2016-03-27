@@ -58,7 +58,11 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 
 É importante salientar que estes diagramas representam apenas o fluxo principal dos casos de uso.
 
-## 3 Referências
+## 3 Legenda de Labels de Issues
+
+[[https://raw.githubusercontent.com/Rabuiat/Source-Code-Inspection/master/tabelaProblemas.png]]
+
+## 4 Referências
 
 Pötter, H.; Schots, M. , 2011. InspectorX: Um Jogo para o Aprendizado em Inspeção de Software. Anais do FEES11 - Fórum de Educação em Engenharia de Software, São Paulo-SP, Brasil.
 Jones, C., 2009. Software Engineering Best Practices, McGraw-Hill Inc., New York, USA.
