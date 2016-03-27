@@ -1,25 +1,23 @@
- TICKET MACHINE - INSPEÇÃO
-PROF. CALEBE DE PAULA BIANCHINI
-DATA DE ENTREGA: ---
+# Ticket Machine - Inspeção
 
-1	Engenharia de Requisitos
+##  1. Engenharia de Requisitos
 
 As estações de trem freqüentemente fornecem máquinas de vender bilhetes que imprimem um bilhete quando um cliente insere a quantia correta para pagar a passagem. As máquinas mantêm uma soma total da quantidade de dinheiro que coletou durante toda sua operação.
 
-1.1	Catálogo dos Atores
+### 1.1	Catálogo dos Atores
 
-Ator	Descrição
-Cliente	Usuário da máquina de vender bilhetes.
+Ator: Cliente
+Descrição: Usuário da máquina de vender bilhetes.
 
 
-1.2	Diagrama dos Casos de Uso
+### 1.2	Diagrama dos Casos de Uso
 
 [[https://github.com/Rabuiat/Source-Code-Inspection/blob/master/12caso_de_uso.png]]
 
 
-1.3	Especificação dos Casos de Uso
+### 1.3	Especificação dos Casos de Uso
 
-1.3.1	CSU01 – Inserir dinheiro
+ 1.3.1	CSU01 – Inserir dinheiro
 
 Identificador	CSU01
 Nome	Inserir dinheiro
@@ -32,10 +30,10 @@ Pós-condição	O valor inserido é adicionado ao saldo total disponível.
 Pontos de Inclusão	N/D
 Pontos de Extensão	N/D
 
-Fluxo Principal
+#### Fluxo Principal
 Ações do Ator	Ações do Sistema
 1. O Cliente insere uma nota de papel-moeda.	
-	2. O Sistema mostra uma mensagem informando para o Cliente aguardar alguns instantes.
+2. O Sistema mostra uma mensagem informando para o Cliente aguardar alguns instantes.
 	3. O Sistema valida a nota de papel-moeda inserida.
 	4. O Sistema adiciona o valor ao saldo disponível.
 	5. O Sistema informa que a nota de papel-moeda foi aceita.
@@ -94,40 +92,40 @@ Ações do Ator	Ações do Sistema
 	3. O Sistema zera o valor do saldo.
 	3. O sistema informa o saldo atual. Caso de Uso é encerrado.
 
-1.4	Protótipos
+### 1.4	Protótipos
 
 1.4.1	Tela principal
 
 [[https://github.com/Rabuiat/Source-Code-Inspection/blob/master/14telaPrincipal.png]]
 
 
-2	Projeto Orientado a Objetos
+## 2	Projeto Orientado a Objetos
 
-2.1	Diagrama de Classes Principal
+### 2.1	Diagrama de Classes Principal
 
 [[https://github.com/Rabuiat/Source-Code-Inspection/blob/master/21DiagramaDeClassesPrincipal.png]]
 
 
-2.2	Diagrama de Classes de interação
+### 2.2	Diagrama de Classes de interação
 
 [[https://github.com/Rabuiat/Source-Code-Inspection/blob/master/22DiagramaDeClasses-Interacao.png]]
 
-2.3	Diagrama de Seqüência – Inserir dinheiro
+### 2.3	Diagrama de Seqüência – Inserir dinheiro
 [[https://github.com/Rabuiat/Source-Code-Inspection/blob/master/23DiagramaDeSequencia.png]]
  
 
-2.4	Diagrama de Seqüência – Solicitar bilhete
+### 2.4	Diagrama de Seqüência – Solicitar bilhete
 
 [[https://github.com/Rabuiat/Source-Code-Inspection/blob/master/24DiagramaDeSequencia-SolicitarBilhete.png]]
 
-2.5	Diagrama de Seqüência – Solicitar troco
+### 2.5	Diagrama de Seqüência – Solicitar troco
 
 [[https://github.com/Rabuiat/Source-Code-Inspection/blob/master/25DiagramaDeSequencia-SolicitarTroco.png]]
 
 É importante salientar que estes diagramas representam apenas o fluxo principal dos casos de uso.
 
 
-3	Inspeção
+## 3	Inspeção
 
 Crie um relatório com o resultado da inspeção deste documento. Liste os defeitos e apresente onde foram encontrados. Classifique os defeitos por categoria (veja tabela abaixo) e quanto à severidade (baixa/média/alta).
 
@@ -150,7 +148,7 @@ Excesso 	Existem trechos de código irrelevantes e desnecessários.
 Dados 	Ocorre quando uma estrutura de dados é manipulada de forma incorreta (por exemplo, quando se tenta acessar um índice inexistente de um vetor/matriz). 
 
 
-4	Referências
+## 4	Referências
 
 Pötter, H.; Schots, M. , 2011. InspectorX: Um Jogo para o Aprendizado em Inspeção de Software. Anais do FEES11 - Fórum de Educação em Engenharia de Software, São Paulo-SP, Brasil.
 Jones, C., 2009. Software Engineering Best Practices, McGraw-Hill Inc., New York, USA.
