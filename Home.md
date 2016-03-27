@@ -17,7 +17,7 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 ### 1.3	Especificação dos Casos de Uso
 
 #### 1.3.1 CSU01 – Inserir dinheiro
-[[https://raw.githubusercontent.com/Rabuiat/Source-Code-Inspection/master/Source%20Code%20Inspection/img/131InserirDinheiro.png]]
+[[https://raw.githubusercontent.com/Rabuiat/Source-Code-Inspection/9d4ac92c1c7194cc8d90f6fd16191c458b4539e9/131InserirDinheiro.png]]
 
 #### 1.3.2 CSU02 – Solicitar bilhete
 
