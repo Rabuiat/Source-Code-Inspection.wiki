@@ -6,8 +6,7 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 
 ### 1.1	Catálogo dos Atores
 
-Ator: Cliente
-Descrição: Usuário da máquina de vender bilhetes.
+[[https://github.com/Rabuiat/Source-Code-Inspection/blob/master/11CatalogoDeAtores.png]]
 
 
 ### 1.2	Diagrama dos Casos de Uso
@@ -18,17 +17,7 @@ Descrição: Usuário da máquina de vender bilhetes.
 ### 1.3	Especificação dos Casos de Uso
 
 #### 1.3.1	CSU01 – Inserir dinheiro
-
-Identificador	CSU01
-Nome	Inserir dinheiro
-Atores	Cliente
-Sumário	Uma quantia de dinheiro é inserida na máquina. É importante ressaltar que essa quantia sempre é representada por uma única nota de papel-moeda.
-Complexidade	Médio
-Regras de Negócio	N/D
-Pré-condições	N/D
-Pós-condição	O valor inserido é adicionado ao saldo total disponível.
-Pontos de Inclusão	N/D
-Pontos de Extensão	N/D
+[[https://github.com/Rabuiat/Source-Code-Inspection/blob/master/131InserirDinheiro.png]]
 
 #### Fluxo Principal
 Ações do Ator	Ações do Sistema
@@ -96,8 +85,7 @@ Ações do Ator	Ações do Sistema
 
 #### 1.4.1	Tela principal
 
-[[https://github.com/Rabuiat/Source-Code-Inspection/blob/master/14telaPrincipal.png]]
-
+[[https://github.com/Rabuiat/Source-Code-Inspection/blob/master/141TelaPrincipal.png]]
 
 ## 2	Projeto Orientado a Objetos
 
