@@ -54,7 +54,7 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 
 ### 2.5	Diagrama de Seqüência – Solicitar troco
 
-[[https://github.com/Rabuiat/Source-Code-Inspection/blob/master/25DiagramaDeSequencia-SolicitarTroco.png]]
+[[https://raw.githubusercontent.com/Rabuiat/Source-Code-Inspection/master/25SolicitarTroco.png]]
 
 É importante salientar que estes diagramas representam apenas o fluxo principal dos casos de uso.
 
